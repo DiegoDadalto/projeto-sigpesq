@@ -2,3 +2,7 @@ app/interface/__pycache__
 Projeto Final - SIGPesq.pdf
 Requisitos.pdf
 .directory
+.venv/
+__pycache__/
+*.pyc
+.env
