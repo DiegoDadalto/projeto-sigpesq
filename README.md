@@ -4,6 +4,13 @@
 
 Projeto acadêmico desenvolvido para a disciplina de Banco de Dados I, do curso de Ciência da Computação da Universidade Federal do Espírito Santo (UFES).
 
+## Participantes:
+
+- Diego Dadi Dadalto (2024200492)
+- Júlia Passamani Aguiar Santos (2024200495)
+- Lázaro Gagno Corrêa (2024200511)
+- Sol Dias da Silva (2024201600)
+
 ## 1. Sobre o projeto
 
 O SIGPesq tem como objetivo centralizar o gerenciamento de projetos de pesquisa universitários, seus participantes, financiamentos, produções científicas e relatórios. O sistema integra uma interface gráfica a um banco de dados relacional, buscando garantir a integridade e a rastreabilidade das informações.
